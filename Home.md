@@ -2,7 +2,7 @@
 
 **Course**: INFO-I 311, Application Development, Fall 2023 <br>
 **Institution**: Indiana University <br>
-**Final Product**: See [Screenshots of Final Product](#screenshots-of-final-product) at the bottom of this page. To see the entire flow of the final product with all screenshots, see the [Final Product](https://github.com/leyla-gulsen/I311_project_part2/wiki/Final-Product) section of this wiki.
+**Final Product**: See [Screenshots of Final Product](#screenshots-of-final-product) at the bottom of this page. To see the entire flow of the final product with all screenshots, please visit the [Final Product](https://github.com/leyla-gulsen/I311_project_part2/wiki/Final-Product) section of this wiki.
 > Imported from my IU enterprise account github.iu.edu/lsgulsen
 
 ## Project Overview
