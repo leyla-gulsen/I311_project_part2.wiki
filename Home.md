@@ -2,7 +2,7 @@
 
 **Course**: INFO-I 311, Application Development, Fall 2023 <br>
 **Institution**: Indiana University <br>
-**Final Product**: See [Screenshots of Final Product](#screenshots-of-final-product)
+**Final Product**: See [Screenshots of Final Product](#screenshots-of-final-product) at the bottom of this page.
 > Imported from my IU enterprise account github.iu.edu/lsgulsen
 
 ## Project Overview
