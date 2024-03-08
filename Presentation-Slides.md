@@ -1,0 +1,1 @@
+Link to Google Slides presentation: [here](https://docs.google.com/presentation/d/19dj9iO13ZI7F8QsvfREGGFvXouMAtJn1STYISyO1G3w/edit?usp=sharing).
