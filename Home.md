@@ -12,7 +12,7 @@ significant enhancements
 aimed at streamlining inventory management and enhancing customer experience with precise order fulfillment projections. 
 The enhancements are designed to ensure seamless operation, utilizing real-time system data to optimize inventory tracking 
 and order management.
-> For more information, please see [course assignment requirements](https://github.com/leyla-gulsen/I311_project_part2/wiki/Course-Assignment-Description) and [documentation](https://github.com/leyla-gulsen/I311_project_part2/wiki/Documentation) within this wiki.
+> For more information, please visit the [course assignment requirements](https://github.com/leyla-gulsen/I311_project_part2/wiki/Course-Assignment-Description) and [documentation](https://github.com/leyla-gulsen/I311_project_part2/wiki/Documentation) within this wiki.
 
 ### Learning Objectives
 - Understand the fundamentals of the Java language
