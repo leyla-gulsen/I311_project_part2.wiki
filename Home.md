@@ -84,7 +84,7 @@ Professor J Duncan for teaching the course and creating a project that was a gre
 Assistants Andy Myers, Erika Becker, and Jeff Hochgesgang for guidance and insights.
 
 ## Screenshots of Final Product
-> To see the entire flow of the final product with all screenshots, see the [Final Product](https://github.com/leyla-gulsen/I311_project_part2/wiki/Final-Product) section of this wiki.
+> To see the entire flow of the final product with all screenshots, please visit the [Final Product](https://github.com/leyla-gulsen/I311_project_part2/wiki/Final-Product) section of this wiki.
 
 **Home Screen**
 
